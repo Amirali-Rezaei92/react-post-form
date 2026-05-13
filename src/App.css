@@ -1,0 +1,27 @@
+.app-container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+.post-list {
+  list-style: none;
+  padding: 0;
+}
+
+.post-item {
+  background: #f4ecb0;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+
+.public {
+  color: green;
+  font-weight: bold;
+}
+
+.draft {
+  color: rgb(255, 157, 0);
+  font-weight: bold;
+}
